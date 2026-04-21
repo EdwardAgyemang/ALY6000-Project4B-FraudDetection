@@ -69,56 +69,56 @@ The following steps were applied in R before analysis:
 ### Visualization 1 — Class Distribution
 > Fraud represents only **0.17%** of all 284,807 transactions — an extreme class imbalance that makes detection challenging.
 
-![Class Imbalance](visualizations/viz1_class_imbalance.png)
+![Class Imbalance](viz1_class_imbalance.png)
 
 ---
 
 ### Visualization 2 — Transaction Amount by Class
 > Contrary to expectation, fraud transactions are often **very small** — fraudsters test stolen cards with tiny purchases ($1–$10) before making large ones.
 
-![Amount by Class](visualizations/viz2_amount_by_class.png)
+![Amount by Class](viz2_amount_by_class.png)
 
 ---
 
 ### Visualization 3 — Transaction Volume by Hour of Day
 > Legitimate transactions drop sharply after midnight. Fraud remains relatively active overnight — making nighttime transactions statistically more suspicious.
 
-![Fraud by Hour](visualizations/viz3_fraud_by_hour.png)
+![Fraud by Hour](viz3_fraud_by_hour.png)
 
 ---
 
 ### Visualization 4 — Class Composition by Amount Category
 > Large transactions (> $500) have the **highest fraud rate** of any amount category — approximately 14–16%.
 
-![Amount Category](visualizations/viz4_fraud_by_amount_category.png)
+![Amount Category](viz4_fraud_by_amount_category.png)
 
 ---
 
 ### Visualization 5 — Fraud Exposure Heatmap
 > The single highest-risk cell: **Large transactions between 4pm–8pm = $10,506 from just 10 cases.** This is where banks should deploy real-time human review.
 
-![Heatmap](visualizations/viz5_fraud_exposure_heatmap.png)
+![Heatmap](viz5_fraud_exposure_heatmap.png)
 
 ---
 
 ### Visualization 6 — PCA Feature Profiles: Fraud vs. Legitimate
 > Features V12, V14, and V17 show **dramatic distributional separation** between fraud and legitimate transactions — proving fraud has a detectable mathematical fingerprint.
 
-![Violin Plot](visualizations/viz6_vfeature_violin.png)
+![Violin Plot](viz6_vfeature_violin.png)
 
 ---
 
 ### Visualization 7 — Cumulative Fraud Dollar Loss Over 48 Hours
 > Total fraud exposure: **$60,127.97** over 48 hours from only 492 transactions. Average loss per fraud transaction: **$122.21.**
 
-![Cumulative Loss](visualizations/viz7_cumulative_fraud_loss.png)
+![Cumulative Loss](viz7_cumulative_fraud_loss.png)
 
 ---
 
 ### Visualization 8 — Fraud Fingerprint Scatter: V14 vs V17
 > Fraud transactions (red) cluster in the lower-left quadrant — completely separate from the legitimate transaction cloud. This visual separation is the foundation of machine learning fraud detection.
 
-![Fingerprint Scatter](visualizations/viz8_fraud_fingerprint_scatter.png)
+![Fingerprint Scatter](viz8_fraud_fingerprint_scatter.png)
 
 ---
 
